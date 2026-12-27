@@ -1,3 +1,5 @@
+<img src="rooster.png" alt="Rep Rooster" width="120">
+
 # Privacy Policy for Rep Rooster
 
 **Last Updated: December 27, 2026**
