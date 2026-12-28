@@ -1,4 +1,4 @@
-# Rep Rooster: Support
+# Support for Workout Alarm: Rep Rooster
 
 Questions, problems or an exercise you would like to see? Write to [omegadiegocastro@gmail.com](mailto:omegadiegocastro@gmail.com). In the app, **Settings → Send feedback** opens the same address.
 

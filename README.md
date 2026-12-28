@@ -1,10 +1,10 @@
-<img src="rooster.png" alt="Rep Rooster" width="120">
+<img src="rooster.png" alt="Workout Alarm: Rep Rooster" width="120">
 
-# Privacy Policy for Rep Rooster
+# Privacy Policy for Workout Alarm: Rep Rooster
 
 **Last Updated: December 27, 2026**
 
-This Privacy Policy describes how the **Rep Rooster** mobile application (in the stores, "Workout Alarm: Rep Rooster"), developed by **Diego de Souza Castro**, handles your information. Rep Rooster is an alarm clock that stops when you finish a short set of exercises, counted by the camera. The name of the app may be translated in your language.
+This Privacy Policy describes how the **Workout Alarm: Rep Rooster** mobile application, on every platform (application id `com.omegadevapps.workoutalarm`), developed by **Diego de Souza Castro**, handles your information. Workout Alarm is an alarm clock that stops when you finish a short set of exercises, counted by the camera. The name of the app may be translated in your language.
 
 This policy applies to every version of the app, on all devices and app stores where it is available.
 
@@ -60,11 +60,13 @@ The app shows no ads, does not track you across other apps and does not sell you
 
 ## 7. Permissions
 
+Which ones you see depends on your phone.
+
 - **Camera:** to count the exercises, and to film a set if you turn that on.
-- **Alarms (iPhone):** to ring at the time you choose, even on silent or with the app closed.
-- **Add to Photos (iPhone):** asked only if you choose to save a video to Photos. The app cannot see your photos.
-- **Exact alarms, notifications and full screen (Android):** to ring on time and open the exercise screen over the lock screen.
-- **Start after a restart (Android):** to set your alarms again when the phone restarts.
+- **Alarms:** to ring at the time you choose, even on silent or with the app closed.
+- **Add to Photos:** asked only if you choose to save a video to Photos. The app cannot see your photos.
+- **Exact alarms, notifications and full screen:** to ring on time and open the exercise screen over the lock screen.
+- **Start after a restart:** to set your alarms again when the phone restarts.
 
 ## 8. Deleting Your Data
 
